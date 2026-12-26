@@ -702,6 +702,7 @@ async function renderAbout() {
     ${section("Use it from your AI assistant", `<p>Claude, or any assistant that speaks the Model Context Protocol, can search the speeches,
       read whole records, trace an article's drafts and check its citations against the UN records directly.
       <a href="#view=about&part=mcp">How to connect it</a>.</p>`, "", "about-mcp-short")}
+    ${section("Other tools", `<p>UN Travaux Préparatoires is part of <a href="https://lszoszk.github.io/humanrights/">Human Rights Law as Data</a>, together with the <a href="https://lszoszk.github.io/generalcomments/">UN Human Rights Database</a>, <a href="https://lszoszk.github.io/UnitedNations_recommendations/">UHRI+</a> (UN recommendations), <a href="https://lszoszk.github.io/hrc-voting/">HRC Voting</a>, <a href="https://lszoszk.github.io/ECHR-Dashboard/">HUDOC Researcher</a> and <a href="https://lszoszk.github.io/african-charter-researcher/">African Charter Researcher</a>.</p>`, "", "about-other-tools")}
     ${section("Acknowledgements", `<p>We gratefully acknowledge Polish high-performance computing infrastructure PLGrid (HPC Centers:
       ACK Cyfronet AGH) for providing computer facilities and support within computational grant no. PLG/2026/020181. The
       grant's GPUs (the Athena cluster) read the scans of the records with the vision model whose text the database uses.</p>`, "", "about-acknowledgements")}

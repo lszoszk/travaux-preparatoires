@@ -934,6 +934,7 @@ $("site-foot").innerHTML = `
     <span class="sf-name">UN Travaux Préparatoires</span>
     <span class="sf-sep">·</span>
     <span>by <a href="https://lszoszk.github.io/" target="_blank" rel="noopener"><b>${authorName}</b></a></span>
+    <span class="sf-part"><span class="sf-sep">·</span> part of <a href="https://lszoszk.github.io/humanrights/" target="_blank" rel="noopener">Human Rights Law as Data</a></span>
     <span class="sf-sep">·</span>
     <span class="sf-label">Supported by</span>
     <span class="sf-sup" title="${affilName}, Poznań — research host">${affilName}</span>
