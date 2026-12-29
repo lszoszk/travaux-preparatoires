@@ -28,6 +28,7 @@ def test_mcp_server():
     assert got[1]["result"]["protocolVersion"] == "2025-06-18"
     assert {t["name"] for t in got[2]["result"]["tools"]} == {"search_travaux", "lookup_travaux", "article_history_travaux",
                                                              "delegation_travaux", "decisions_travaux", "amendments_travaux"}
+    assert all(t["title"] and t["annotations"]["readOnlyHint"] is True for t in got[2]["result"]["tools"])
     assert "A/C.3/SR.127, pp. 2-3 (Baroody, Saudi Arabia)" in got[3]["result"]["content"][0]["text"]
     assert "have or to adopt" in got[4]["result"]["content"][0]["text"]
     assert got[5]["error"]["code"] == -32602

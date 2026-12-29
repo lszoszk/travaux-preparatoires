@@ -62,9 +62,13 @@ INSTRUCTIONS = (
     "never quote them as official UN English text, and always cite the French original."
 )
 
+# Every tool only reads a closed corpus; clients use these hints to decide when to ask the user first.
+READ_ONLY = {"readOnlyHint": True, "idempotentHint": True, "openWorldHint": False}
 TOOLS = [
     {
         "name": "search_travaux",
+        "title": "Search the drafting records",
+        "annotations": READ_ONLY,
         "description": (
             "Search the drafting records of the UDHR, ICCPR and ICESCR. Returns passages (speeches, chair's statements, "
             "votes, document paragraphs) with citation, date, body, session and the final/draft article tag. "
@@ -106,6 +110,8 @@ TOOLS = [
     },
     {
         "name": "lookup_travaux",
+        "title": "Read a passage or a record's outline",
+        "annotations": READ_ONLY,
         "description": (
             "Read one passage in full by its id (from search_travaux): full text, citation, date, article tag provenance, "
             "the heading or chair's announcement before it, and the UN scan link. Or pass a UN document symbol to get "
@@ -121,6 +127,8 @@ TOOLS = [
     },
     {
         "name": "article_history_travaux",
+        "title": "Trace the drafting history of an article",
+        "annotations": READ_ONLY,
         "description": (
             "The complete drafting history of one article (UDHR 1–30, ICCPR 1–53, ICESCR 1–31): its adopted text, "
             "the draft texts stage by stage (with draft article numbers and dates), the meetings that debated it "
@@ -137,6 +145,8 @@ TOOLS = [
     },
     {
         "name": "delegation_travaux",
+        "title": "Follow a delegation through the drafting",
+        "annotations": READ_ONLY,
         "description": (
             "Profile of one delegation (or one individual delegate within a delegation): its speakers, sessions attended, "
             "speeches by article (sorted from most-debated article down), amendments sponsored, proposals put to the vote, "
@@ -153,6 +163,8 @@ TOOLS = [
     },
     {
         "name": "decisions_travaux",
+        "title": "Search decisions and votes",
+        "annotations": READ_ONLY,
         "description": (
             "Search the 6,768 recorded votes and decisions (including 302 roll-call votes) across the drafting of the UDHR, "
             "ICCPR and ICESCR. Filter by instrument, final article, outcome (adopted/rejected), delegation (proposer or roll-call voter), "
@@ -174,6 +186,8 @@ TOOLS = [
     },
     {
         "name": "amendments_travaux",
+        "title": "Search amendments and proposals",
+        "annotations": READ_ONLY,
         "description": (
             "Search the 2,716 documents cited as amendments or proposals (L-series and working papers), with their sponsor "
             "delegations (from session reports and meeting records), target articles, meeting symbols, whether full text is "
