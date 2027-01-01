@@ -16,6 +16,7 @@
 - Operators: "exact phrase", AND, OR, NOT, prefix* ; in the box: speaker:cassin, delegation:Lebanon, art:18, instrument:ICCPR, doc:E/CN.4/SR.60, topic:federal_clause
 - A record, at a passage: {{SITE_URL}}#view=search&open=E/CN.4/SR.60
 - An article through the drafting: {{SITE_URL}}#view=article&i=UDHR&n=18 (i = UDHR, ICCPR or ICESCR)
+- A plain page for an article, readable without JavaScript (drafts, meetings, who spoke, amendments, links to the UN documents): {{SITE_URL}}article/iccpr-19/ ; the list: {{SITE_URL}}article/
 - A question in plain words (Ask, search by meaning; the question is sent to Voyage AI): {{SITE_URL}}#view=ask&qa=<question>
 
 ## How to cite
